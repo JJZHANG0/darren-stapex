@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAPEX — Book a Test Ride</title>
+  <meta name="description" content="Book your STAPEX test ride. Select your city, choose your model, and experience the ride." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/buy.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="product.html">Product</a>
+    <a href="design.html">Design</a>
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="buy.html">Book a Ride</a>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">STA<span>P</span>EX</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="design.html">Design</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+    </ul>
+    <a href="buy.html" class="nav-cta active-cta">Book a Ride</a>
+    <button class="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============ BUY HERO ============ -->
+  <section class="buy-hero">
+    <div class="buy-hero-bg">
+      <canvas id="buyHeroCanvas"></canvas>
+    </div>
+    <div class="buy-hero-content">
+      <div class="label reveal" style="justify-content:center; margin-bottom:32px;">Start Here</div>
+      <h1 class="buy-hero-title">
+        <span class="bht-1">Your ride</span>
+        <span class="bht-2">starts now.</span>
+      </h1>
+      <p class="buy-hero-sub reveal delay-3">Book a test ride. No commitment. Just the experience.</p>
+    </div>
+  </section>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <div class="buy-layout">
+    <!-- LEFT: FORM -->
+    <div class="buy-form-side">
+      <form class="buy-form" id="buyForm">
+        <!-- Step 1: Model -->
+        <div class="form-section" id="step1">
+          <div class="form-section-header">
+            <span class="form-step-num">01</span>
+            <h2 class="form-section-title">Choose Your Model</h2>
+          </div>
+
+          <div class="model-options">
+            <label class="model-option hover-target">
+              <input type="radio" name="model" value="lite" />
+              <div class="model-option-card">
+                <div class="moc-visual lite-vis"></div>
+                <div class="moc-info">
+                  <h3>STAPEX Lite</h3>
+                  <p>Entry — ¥4,999</p>
+                  <span>25 km/h · 60 km</span>
+                </div>
+                <div class="moc-check"><i class="fas fa-check"></i></div>
+              </div>
+            </label>
+            <label class="model-option hover-target">
+              <input type="radio" name="model" value="core" checked />
+              <div class="model-option-card selected">
+                <div class="model-badge">Popular</div>
+                <div class="moc-visual core-vis"></div>
+                <div class="moc-info">
+                  <h3>STAPEX Core</h3>
+                  <p>Core — ¥7,999</p>
+                  <span>35 km/h · 80 km</span>
+                </div>
+                <div class="moc-check"><i class="fas fa-check"></i></div>
+              </div>
+            </label>
+            <label class="model-option hover-target">
+              <input type="radio" name="model" value="pro" />
+              <div class="model-option-card">
+                <div class="moc-visual pro-vis"></div>
+                <div class="moc-info">
+                  <h3>STAPEX Pro</h3>
+                  <p>Elite — ¥12,999</p>
+                  <span>45 km/h · 120 km</span>
+                </div>
+                <div class="moc-check"><i class="fas fa-check"></i></div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 2: City -->
+        <div class="form-section" id="step2">
+          <div class="form-section-header">
+            <span class="form-step-num">02</span>
+            <h2 class="form-section-title">Select Your City</h2>
+          </div>
+
+          <div class="city-grid">
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Shanghai" checked />
+              <div class="city-card selected">
+                <span class="city-dot"></span>
+                Shanghai
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Beijing" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Beijing
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Shenzhen" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Shenzhen
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Chengdu" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Chengdu
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Hangzhou" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Hangzhou
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Guangzhou" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Guangzhou
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Wuhan" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Wuhan
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Nanjing" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Nanjing
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Chongqing" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Chongqing
+              </div>
+            </label>
+            <label class="city-option hover-target">
+              <input type="radio" name="city" value="Suzhou" />
+              <div class="city-card">
+                <span class="city-dot"></span>
+                Suzhou
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 3: Intent -->
+        <div class="form-section" id="step3">
+          <div class="form-section-header">
+            <span class="form-step-num">03</span>
+            <h2 class="form-section-title">What Are You Looking For?</h2>
+          </div>
+          <div class="intent-options">
+            <label class="intent-option hover-target">
+              <input type="radio" name="intent" value="testride" checked />
+              <div class="intent-card selected">
+                <i class="fas fa-motorcycle"></i>
+                <h3>Test Ride</h3>
+                <p>Try before you buy. 45 minutes. No pressure.</p>
+              </div>
+            </label>
+            <label class="intent-option hover-target">
+              <input type="radio" name="intent" value="buy" />
+              <div class="intent-card">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>Order Now</h3>
+                <p>Ready to commit. Let's make it official.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 4: Contact -->
+        <div class="form-section" id="step4">
+          <div class="form-section-header">
+            <span class="form-step-num">04</span>
+            <h2 class="form-section-title">Your Details</h2>
+          </div>
+
+          <div class="form-fields">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="field-label" for="firstName">First Name</label>
+                <input type="text" id="firstName" class="field-input" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label class="field-label" for="lastName">Last Name</label>
+                <input type="text" id="lastName" class="field-input" placeholder="Last name" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="phone">Phone</label>
+              <input type="tel" id="phone" class="field-input" placeholder="+86 ··· ···· ····" required />
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="email">Email</label>
+              <input type="email" id="email" class="field-input" placeholder="your@email.com" required />
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="date">Preferred Date</label>
+              <input type="date" id="date" class="field-input" required />
+            </div>
+            <div class="form-field">
+              <label class="field-label" for="message">Anything Else? (optional)</label>
+              <textarea id="message" class="field-input field-textarea" placeholder="Any questions or requests..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <div class="form-submit-area">
+          <button type="submit" class="buy-submit-btn hover-target">
+            <span class="submit-text">Confirm My Booking</span>
+            <span class="submit-arrow"><i class="fas fa-arrow-right"></i></span>
+          </button>
+          <p class="form-note">Free to book · Cancel anytime · No deposit required</p>
+        </div>
+      </form>
+
+      <!-- Success State -->
+      <div class="buy-success" id="buySuccess" style="display:none;">
+        <div class="success-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h2 class="success-title">You're confirmed.</h2>
+        <p class="success-text">Your test ride booking is confirmed. We'll contact you within 24 hours to finalize details.</p>
+        <div class="success-summary" id="successSummary"></div>
+        <a href="index.html" class="btn btn-outline" style="margin-top:32px;">Back to Home</a>
+      </div>
+    </div>
+
+    <!-- RIGHT: SUMMARY PANEL -->
+    <div class="buy-summary-side">
+      <div class="summary-panel">
+        <div class="summary-header">
+          <span class="summary-label">Your Selection</span>
+        </div>
+
+        <div class="summary-model" id="summaryModel">
+          <div class="summary-model-visual core-sum-vis"></div>
+          <div class="summary-model-info">
+            <span class="sum-brand">STAPEX</span>
+            <span class="sum-name" id="sumModelName">CORE</span>
+            <span class="sum-price" id="sumPrice">¥7,999</span>
+          </div>
+        </div>
+
+        <div class="summary-details">
+          <div class="sum-row">
+            <span class="sum-key">City</span>
+            <span class="sum-val" id="sumCity">Shanghai</span>
+          </div>
+          <div class="sum-row">
+            <span class="sum-key">Type</span>
+            <span class="sum-val" id="sumIntent">Test Ride</span>
+          </div>
+          <div class="sum-row">
+            <span class="sum-key">Date</span>
+            <span class="sum-val" id="sumDate">TBD</span>
+          </div>
+        </div>
+
+        <div class="summary-features">
+          <div class="sum-feature">
+            <i class="fas fa-shield-halved"></i>
+            <span>45-min guided experience</span>
+          </div>
+          <div class="sum-feature">
+            <i class="fas fa-rotate-left"></i>
+            <span>Cancel anytime, free</span>
+          </div>
+          <div class="sum-feature">
+            <i class="fas fa-star"></i>
+            <span>Expert rider guide</span>
+          </div>
+          <div class="sum-feature">
+            <i class="fas fa-certificate"></i>
+            <span>No license required (Lite/Core)</span>
+          </div>
+        </div>
+
+        <div class="summary-quote">
+          <p>"The first ride always answers the question."</p>
+        </div>
+      </div>
+
+      <!-- Trust badges -->
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <i class="fas fa-shield-halved"></i>
+          <span>100% Legal</span>
+        </div>
+        <div class="trust-badge">
+          <i class="fas fa-award"></i>
+          <span>2-Year Warranty</span>
+        </div>
+        <div class="trust-badge">
+          <i class="fas fa-truck"></i>
+          <span>Free Delivery</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">STA<span>P</span>EX</a>
+        <p class="footer-tagline">Legal Motorcycle Aesthetics.<br/>Built for those who refuse to compromise.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="product.html">STAPEX Lite</a></li>
+          <li><a href="product.html">STAPEX Core</a></li>
+          <li><a href="product.html">STAPEX Pro</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">Dealers</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 STAPEX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/buy.js"></script>
+</body>
+</html>

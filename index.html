@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAPEX — Legal Motorcycle Aesthetics</title>
+  <meta name="description" content="STAPEX redefines urban riding. Legal by design. Motorcycle aesthetics. Built for the city." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="product.html">Product</a>
+    <a href="design.html">Design</a>
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="buy.html">Book a Ride</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">STA<span>P</span>EX</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="design.html">Design</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+    </ul>
+    <a href="buy.html" class="nav-cta">Book a Ride</a>
+    <button class="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <!-- Animated particles -->
+      <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-label reveal delay-1">
+        <span class="hero-label-dot"></span>
+        Legal Motorcycle Aesthetics
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line" id="heroLine1">UNCOMPROMISING.</span>
+        <span class="hero-line hero-line-muted" id="heroLine2">LEGAL. BUT</span>
+        <span class="hero-line hero-line-accent" id="heroLine3">UNCOMPROMISING.</span>
+      </h1>
+      <p class="hero-sub reveal delay-3">
+        The city is your track. The rules are your canvas.
+      </p>
+      <div class="hero-actions reveal delay-4">
+        <a href="product.html" class="btn btn-primary">
+          Explore
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="buy.html" class="btn btn-outline">Book a Ride</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+
+    <div class="hero-stat-row">
+      <div class="hero-stat reveal delay-2">
+        <span class="hero-stat-num" data-count="100" data-suffix="%">0%</span>
+        <span class="hero-stat-label">Street Legal</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat reveal delay-3">
+        <span class="hero-stat-num" data-count="3" data-suffix=" Models">0</span>
+        <span class="hero-stat-label">Lineup</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat reveal delay-4">
+        <span class="hero-stat-num" data-count="40" data-suffix="+ Cities">0</span>
+        <span class="hero-stat-label">Available In</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2: VALUE STATEMENT ============ -->
+  <section class="value-section">
+    <div class="value-container">
+      <div class="value-left">
+        <div class="label reveal">The STAPEX Way</div>
+      </div>
+      <div class="value-right">
+        <h2 class="value-title reveal delay-1">
+          Motorcycle aesthetics.<br/>
+          <em>Built for the city.</em>
+        </h2>
+        <p class="value-text reveal delay-2">
+          We don't compromise on how you look. We don't compromise on how you ride. 
+          We just made it legal.
+        </p>
+        <a href="design.html" class="btn btn-ghost reveal delay-3">
+          Our Philosophy <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="value-visual reveal-scale delay-2">
+      <div class="value-visual-inner">
+        <div class="value-orb value-orb-1"></div>
+        <div class="value-orb value-orb-2"></div>
+        <div class="value-lines">
+          <svg viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 200 Q200 100 400 200 Q600 300 800 200" stroke="rgba(10,132,255,0.3)" stroke-width="1" fill="none"/>
+            <path d="M0 220 Q200 120 400 220 Q600 320 800 220" stroke="rgba(10,132,255,0.15)" stroke-width="1" fill="none"/>
+            <path d="M0 180 Q200 80 400 180 Q600 280 800 180" stroke="rgba(255,255,255,0.05)" stroke-width="1" fill="none"/>
+          </svg>
+        </div>
+        <div class="value-center-text">
+          <span>RIDE</span>
+          <span>LEGAL</span>
+          <span>BOLD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3: CORE FEATURES ============ -->
+  <section class="features-section" id="features">
+    <div class="features-container">
+      <div class="features-header">
+        <div class="label reveal">Core DNA</div>
+        <h2 class="section-title reveal delay-1">Three pillars.<br/>One identity.</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal delay-1">
+          <div class="feature-icon">
+            <div class="feature-icon-bg"></div>
+            <i class="fas fa-shield-halved"></i>
+          </div>
+          <div class="feature-num">01</div>
+          <h3 class="feature-title">Legal by Design</h3>
+          <p class="feature-text">
+            Every curve, every spec, every watt — engineered to meet road regulations without losing an inch of soul.
+          </p>
+          <div class="feature-line"></div>
+        </div>
+
+        <div class="feature-card reveal delay-2">
+          <div class="feature-icon">
+            <div class="feature-icon-bg"></div>
+            <i class="fas fa-bolt"></i>
+          </div>
+          <div class="feature-num">02</div>
+          <h3 class="feature-title">Motorcycle-Level Aesthetics</h3>
+          <p class="feature-text">
+            Aggressive stance. Precision engineering. A design language pulled straight from the track.
+          </p>
+          <div class="feature-line"></div>
+        </div>
+
+        <div class="feature-card reveal delay-3">
+          <div class="feature-icon">
+            <div class="feature-icon-bg"></div>
+            <i class="fas fa-microchip"></i>
+          </div>
+          <div class="feature-num">03</div>
+          <h3 class="feature-title">Smart Urban Riding</h3>
+          <p class="feature-text">
+            Intelligent systems that learn your city. Adaptive response. Connected riding experience.
+          </p>
+          <div class="feature-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 4: PRODUCT LINEUP ============ -->
+  <section class="lineup-section" id="lineup">
+    <div class="lineup-header">
+      <div class="label reveal">The Lineup</div>
+      <h2 class="section-title reveal delay-1">Choose your<br/>identity.</h2>
+    </div>
+
+    <div class="lineup-cards">
+      <div class="lineup-card reveal delay-1 hover-target" onclick="location.href='product.html'">
+        <div class="lineup-card-bg"></div>
+        <div class="lineup-card-glow"></div>
+        <div class="lineup-visual">
+          <div class="lineup-bike-silhouette lite"></div>
+        </div>
+        <div class="lineup-info">
+          <div class="lineup-badge">Entry</div>
+          <h3 class="lineup-name">STAPEX<br/>Lite</h3>
+          <p class="lineup-desc">Pure. Minimal. Entry point to the identity.</p>
+          <div class="lineup-spec-row">
+            <span class="lineup-spec"><span class="spec-val">25</span> km/h</span>
+            <span class="lineup-spec"><span class="spec-val">60</span> km Range</span>
+            <span class="lineup-spec"><span class="spec-val">17</span> kg</span>
+          </div>
+          <div class="lineup-cta">
+            <span>Explore Lite</span>
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="lineup-card lineup-card-featured reveal delay-2 hover-target" onclick="location.href='product.html'">
+        <div class="lineup-card-bg"></div>
+        <div class="lineup-card-glow featured-glow"></div>
+        <div class="lineup-badge-top">Most Popular</div>
+        <div class="lineup-visual">
+          <div class="lineup-bike-silhouette core"></div>
+        </div>
+        <div class="lineup-info">
+          <div class="lineup-badge featured-badge">Core</div>
+          <h3 class="lineup-name">STAPEX<br/>Core</h3>
+          <p class="lineup-desc">The perfect balance of design and power.</p>
+          <div class="lineup-spec-row">
+            <span class="lineup-spec"><span class="spec-val">35</span> km/h</span>
+            <span class="lineup-spec"><span class="spec-val">80</span> km Range</span>
+            <span class="lineup-spec"><span class="spec-val">21</span> kg</span>
+          </div>
+          <div class="lineup-cta featured-cta">
+            <span>Explore Core</span>
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="lineup-card reveal delay-3 hover-target" onclick="location.href='product.html'">
+        <div class="lineup-card-bg"></div>
+        <div class="lineup-card-glow"></div>
+        <div class="lineup-visual">
+          <div class="lineup-bike-silhouette pro"></div>
+        </div>
+        <div class="lineup-info">
+          <div class="lineup-badge">Elite</div>
+          <h3 class="lineup-name">STAPEX<br/>Pro</h3>
+          <p class="lineup-desc">Maximum performance. Unmatched presence.</p>
+          <div class="lineup-spec-row">
+            <span class="lineup-spec"><span class="spec-val">45</span> km/h</span>
+            <span class="lineup-spec"><span class="spec-val">120</span> km Range</span>
+            <span class="lineup-spec"><span class="spec-val">24</span> kg</span>
+          </div>
+          <div class="lineup-cta">
+            <span>Explore Pro</span>
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 5: LIFESTYLE ============ -->
+  <section class="lifestyle-section">
+    <div class="lifestyle-grid">
+      <div class="lifestyle-item lifestyle-item-large reveal-scale">
+        <div class="lifestyle-img night-ride">
+          <div class="lifestyle-overlay">
+            <span class="lifestyle-tag">Urban Night</span>
+          </div>
+        </div>
+      </div>
+      <div class="lifestyle-item reveal-scale delay-1">
+        <div class="lifestyle-img youth">
+          <div class="lifestyle-overlay">
+            <span class="lifestyle-tag">Identity</span>
+          </div>
+        </div>
+      </div>
+      <div class="lifestyle-item reveal-scale delay-2">
+        <div class="lifestyle-img city">
+          <div class="lifestyle-overlay">
+            <span class="lifestyle-tag">The City</span>
+          </div>
+        </div>
+      </div>
+      <div class="lifestyle-item reveal-scale delay-3">
+        <div class="lifestyle-img detail">
+          <div class="lifestyle-overlay">
+            <span class="lifestyle-tag">Precision</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lifestyle-quote reveal">
+      <blockquote>
+        "The road doesn't define you.<br/>
+        <em>You define it.</em>"
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 6: FINAL CTA ============ -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <div class="cta-glow"></div>
+    </div>
+    <div class="cta-content">
+      <div class="label reveal" style="justify-content:center;">Join the Ride</div>
+      <h2 class="cta-title reveal delay-1">
+        Ready to be<br/>
+        <span class="cta-accent">uncompromising?</span>
+      </h2>
+      <p class="cta-sub reveal delay-2">
+        Cities across the country. One identity. Your ride starts here.
+      </p>
+      <div class="cta-actions reveal delay-3">
+        <a href="buy.html" class="btn btn-primary">Book a Test Ride</a>
+        <a href="product.html" class="btn btn-outline">View All Models</a>
+      </div>
+      <div class="cta-cities reveal delay-4">
+        <span>Shanghai</span>
+        <span class="dot">·</span>
+        <span>Beijing</span>
+        <span class="dot">·</span>
+        <span>Shenzhen</span>
+        <span class="dot">·</span>
+        <span>Chengdu</span>
+        <span class="dot">·</span>
+        <span>Hangzhou</span>
+        <span class="dot">·</span>
+        <span>+35 More</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">STA<span>P</span>EX</a>
+        <p class="footer-tagline">Legal Motorcycle Aesthetics.<br/>Built for those who refuse to compromise.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="product.html">STAPEX Lite</a></li>
+          <li><a href="product.html">STAPEX Core</a></li>
+          <li><a href="product.html">STAPEX Pro</a></li>
+          <li><a href="product.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="buy.html">Book a Ride</a></li>
+          <li><a href="#">Dealers</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 STAPEX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

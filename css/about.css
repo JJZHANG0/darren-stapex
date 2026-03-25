@@ -1,0 +1,456 @@
+/* ============================================
+   STAPEX ABOUT PAGE STYLES
+   ============================================ */
+
+/* ============ HERO ============ */
+.about-hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--black);
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.about-hero-bg canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.about-hero-eyebrow {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.about-hero-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.aht-1, .aht-2, .aht-3, .aht-4 {
+  display: block;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: ahtIn 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.aht-1 {
+  font-size: clamp(32px, 5vw, 64px);
+  color: var(--grey-3);
+  animation-delay: 0.2s;
+}
+
+.aht-2 {
+  font-size: clamp(80px, 14vw, 180px);
+  color: var(--white);
+  animation-delay: 0.35s;
+}
+
+.aht-3 {
+  font-size: clamp(32px, 5vw, 64px);
+  color: var(--grey-3);
+  animation-delay: 0.5s;
+}
+
+.aht-4 {
+  font-size: clamp(60px, 10vw, 120px);
+  background: linear-gradient(135deg, var(--blue) 0%, rgba(10,132,255,0.5) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation-delay: 0.65s;
+}
+
+@keyframes ahtIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============ WHY ============ */
+.about-why {
+  padding: 140px 80px;
+  background: var(--deep);
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.why-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.why-left .label { margin-bottom: 32px; }
+
+.why-year {
+  font-size: 80px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.05);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.why-founding {
+  font-size: 13px;
+  color: var(--grey-4);
+  letter-spacing: 0.1em;
+}
+
+.why-statement {
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  margin-bottom: 40px;
+}
+
+.why-body {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--grey-4);
+  line-height: 1.9;
+  margin-bottom: 24px;
+  max-width: 580px;
+}
+
+/* ============ WHAT ============ */
+.about-what {
+  padding: 140px 80px;
+  background: var(--black);
+}
+
+.what-headline {
+  max-width: 1200px;
+  margin: 0 auto 80px;
+}
+
+.what-accent {
+  color: var(--blue);
+  font-style: italic;
+}
+
+.what-visual {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  margin-bottom: 80px;
+}
+
+.what-visual canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.what-text-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.what-text-overlay span {
+  font-size: clamp(24px, 4vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: rgba(255,255,255,0.06);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.what-items {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 64px;
+}
+
+.what-item {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.wi-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  background: var(--blue-subtle);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--blue);
+  transition: all var(--transition-med);
+}
+
+.what-item:hover .wi-icon {
+  background: rgba(10,132,255,0.2);
+  box-shadow: 0 0 16px var(--blue-glow);
+}
+
+.what-item h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+.what-item p {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--grey-4);
+  line-height: 1.7;
+}
+
+/* ============ PHILOSOPHY ============ */
+.about-philosophy {
+  padding: 140px 80px;
+  background: var(--dark);
+}
+
+.philosophy-header {
+  max-width: 1200px;
+  margin: 0 auto 80px;
+}
+
+.philosophy-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 64px;
+}
+
+.philosophy-item {
+  position: relative;
+  padding-top: 40px;
+}
+
+.phi-num {
+  font-size: 64px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  position: absolute;
+  top: -20px;
+  left: 0;
+}
+
+.phi-line {
+  width: 32px;
+  height: 2px;
+  background: var(--blue);
+  margin-bottom: 24px;
+  transition: width var(--transition-med);
+}
+
+.philosophy-item:hover .phi-line { width: 64px; }
+
+.phi-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+
+.phi-text {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--grey-4);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.phi-quote {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--grey-5);
+  border-left: 2px solid rgba(10,132,255,0.3);
+  padding-left: 16px;
+  line-height: 1.6;
+}
+
+/* ============ VISION ============ */
+.about-vision {
+  position: relative;
+  padding: 160px 80px;
+  text-align: center;
+  overflow: hidden;
+  background: var(--black);
+}
+
+.vision-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.vision-bg canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.vision-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.vision-content .label {
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.vision-title {
+  font-size: clamp(48px, 7vw, 96px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--white);
+  margin-bottom: 40px;
+}
+
+.vision-accent {
+  display: block;
+  background: linear-gradient(135deg, var(--blue) 0%, rgba(10,132,255,0.5) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vision-text {
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--grey-4);
+  line-height: 1.8;
+  margin-bottom: 64px;
+}
+
+.vision-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.vision-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.vs-num {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: -0.02em;
+  display: block;
+}
+
+.vs-label {
+  font-size: 11px;
+  color: var(--grey-4);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* ============ CLOSING ============ */
+.about-closing {
+  padding: 160px 80px;
+  background: var(--deep);
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+
+.closing-line {
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.closing-line span {
+  display: block;
+  font-size: clamp(32px, 5.5vw, 80px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--grey-3);
+  padding: 4px 0;
+}
+
+.closing-line-2 span {
+  color: var(--white);
+}
+
+.closing-line-2 span em {
+  font-style: italic;
+  color: var(--grey-4);
+}
+
+.closing-line-3 span {
+  color: var(--white);
+}
+
+.closing-cta {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 64px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+  .why-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .philosophy-grid,
+  .what-items {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-why,
+  .about-what,
+  .about-philosophy,
+  .about-vision,
+  .about-closing {
+    padding: 100px 24px;
+  }
+  .vision-stats { gap: 32px; }
+  .what-visual { height: 200px; }
+  .what-text-overlay { gap: 32px; }
+  .what-text-overlay span { font-size: 20px; }
+}

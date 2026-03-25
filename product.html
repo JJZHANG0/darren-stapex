@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAPEX Core — The Perfect Balance of Design and Power</title>
+  <meta name="description" content="STAPEX Core. The perfect balance of design and power. Legal by design, motorcycle aesthetics." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/product.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="product.html">Product</a>
+    <a href="design.html">Design</a>
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="buy.html">Book a Ride</a>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">STA<span>P</span>EX</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html" class="active">Product</a></li>
+      <li><a href="design.html">Design</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+    </ul>
+    <a href="buy.html" class="nav-cta">Book a Ride</a>
+    <button class="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============ MODEL SELECTOR ============ -->
+  <div class="model-selector">
+    <button class="model-btn" data-model="lite">Lite</button>
+    <button class="model-btn active" data-model="core">Core</button>
+    <button class="model-btn" data-model="pro">Pro</button>
+  </div>
+
+  <!-- ============ PRODUCT HERO ============ -->
+  <section class="product-hero" id="top">
+    <div class="product-hero-bg">
+      <div class="product-hero-glow"></div>
+      <canvas class="product-canvas" id="productCanvas"></canvas>
+    </div>
+
+    <div class="product-hero-content">
+      <div class="product-hero-label reveal">
+        <span class="label">STAPEX Collection</span>
+      </div>
+      <div class="product-name-wrap">
+        <h1 class="product-name" id="productName">
+          <span class="product-name-prefix">STAPEX</span>
+          <span class="product-name-model" id="modelName">CORE</span>
+        </h1>
+      </div>
+      <p class="product-tagline reveal delay-2" id="productTagline">
+        "The Perfect Balance of Design and Power"
+      </p>
+      <div class="product-hero-actions reveal delay-3">
+        <a href="buy.html" class="btn btn-primary">Order Now</a>
+        <a href="buy.html" class="btn btn-outline">Test Ride</a>
+      </div>
+    </div>
+
+    <!-- Product 3D visual -->
+    <div class="product-3d-area">
+      <div class="product-3d-inner" id="product3D">
+        <div class="product-ring product-ring-1"></div>
+        <div class="product-ring product-ring-2"></div>
+        <div class="product-ring product-ring-3"></div>
+        <canvas class="product-visual-canvas" id="productVisualCanvas"></canvas>
+        <div class="product-glow-core"></div>
+      </div>
+    </div>
+
+    <div class="product-scroll-hint">
+      <span>Scroll to discover</span>
+      <div class="product-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ VALUE STATEMENT ============ -->
+  <section class="product-value-section">
+    <div class="product-value-inner">
+      <div class="product-value-text reveal">
+        <p>Not a vehicle.</p>
+        <p class="accent">An extension of who you are.</p>
+      </div>
+      <div class="product-value-side reveal-right delay-2">
+        <p>STAPEX Core doesn't just move you through the city — it makes a statement before you even start the engine.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESIGN SECTION ============ -->
+  <section class="product-design-section">
+    <div class="product-section-label reveal">
+      <div class="label">Design Language</div>
+    </div>
+
+    <div class="product-design-grid">
+      <div class="design-panel design-panel-main reveal-scale">
+        <div class="design-visual design-visual-1">
+          <div class="design-art">
+            <canvas id="designCanvas1"></canvas>
+          </div>
+        </div>
+        <div class="design-caption">
+          <span class="design-num">01</span>
+          <h3>Aggressive Stance</h3>
+          <p>Low-slung profile. Track-inspired geometry.</p>
+        </div>
+      </div>
+      <div class="design-panel reveal-right delay-1">
+        <div class="design-visual design-visual-2">
+          <div class="design-art">
+            <canvas id="designCanvas2"></canvas>
+          </div>
+        </div>
+        <div class="design-caption">
+          <span class="design-num">02</span>
+          <h3>Precision Finishing</h3>
+          <p>Every surface. Considered. Crafted.</p>
+        </div>
+      </div>
+      <div class="design-panel reveal-right delay-2">
+        <div class="design-visual design-visual-3">
+          <div class="design-art">
+            <canvas id="designCanvas3"></canvas>
+          </div>
+        </div>
+        <div class="design-caption">
+          <span class="design-num">03</span>
+          <h3>Signature Lights</h3>
+          <p>Unmistakable at any angle. Day or night.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEGAL SECTION ============ -->
+  <section class="product-legal-section">
+    <div class="legal-content">
+      <div class="legal-badge reveal">
+        <i class="fas fa-shield-halved"></i>
+        <span>100% Street Legal</span>
+      </div>
+      <h2 class="legal-title reveal delay-1">
+        Looks like it shouldn't be.<br/>
+        <span class="legal-accent">Legally, it is.</span>
+      </h2>
+      <p class="legal-text reveal delay-2">
+        Every STAPEX model is engineered to meet the most stringent urban road regulations — without ever compromising its visual identity.
+      </p>
+
+      <div class="legal-grid reveal delay-3">
+        <div class="legal-item">
+          <i class="fas fa-check-circle"></i>
+          <span>Road Classification</span>
+          <p>Registered as Class II electric vehicle</p>
+        </div>
+        <div class="legal-item">
+          <i class="fas fa-check-circle"></i>
+          <span>Speed Compliance</span>
+          <p>25–45 km/h within legal limits</p>
+        </div>
+        <div class="legal-item">
+          <i class="fas fa-check-circle"></i>
+          <span>Safety Certified</span>
+          <p>GB/T national standard compliant</p>
+        </div>
+        <div class="legal-item">
+          <i class="fas fa-check-circle"></i>
+          <span>License Not Required</span>
+          <p>Lite & Core models — no license needed</p>
+        </div>
+      </div>
+    </div>
+    <div class="legal-visual reveal-right delay-2">
+      <div class="legal-cert">
+        <div class="cert-inner">
+          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+          <div class="cert-text">CERTIFIED</div>
+          <div class="cert-sub">Legal by Design</div>
+          <div class="cert-ring-1"></div>
+          <div class="cert-ring-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RIDING EXPERIENCE ============ -->
+  <section class="product-ride-section">
+    <div class="ride-header">
+      <div class="label reveal">The Experience</div>
+      <h2 class="section-title reveal delay-1">
+        This is what<br/>riding feels like.
+      </h2>
+    </div>
+
+    <div class="ride-features">
+      <div class="ride-feature reveal delay-1">
+        <div class="ride-feature-num">0<span>–</span>35</div>
+        <div class="ride-feature-unit">km/h</div>
+        <p>Instant torque response. No hesitation.</p>
+      </div>
+      <div class="ride-feature reveal delay-2">
+        <div class="ride-feature-num">80</div>
+        <div class="ride-feature-unit">km Range</div>
+        <p>One charge. A full day in the city.</p>
+      </div>
+      <div class="ride-feature reveal delay-3">
+        <div class="ride-feature-num">3.5</div>
+        <div class="ride-feature-unit">h Charge</div>
+        <p>Standard charging. Fast charging available.</p>
+      </div>
+      <div class="ride-feature reveal delay-4">
+        <div class="ride-feature-num">21</div>
+        <div class="ride-feature-unit">kg Frame</div>
+        <p>Aerospace-grade alloy. Weightless feel.</p>
+      </div>
+    </div>
+
+    <div class="ride-bar-visual reveal delay-2">
+      <div class="ride-bar">
+        <div class="ride-bar-label">Acceleration Response</div>
+        <div class="ride-bar-track"><div class="ride-bar-fill" data-width="92"></div></div>
+        <span class="ride-bar-val">92%</span>
+      </div>
+      <div class="ride-bar">
+        <div class="ride-bar-label">Ride Smoothness</div>
+        <div class="ride-bar-track"><div class="ride-bar-fill" data-width="96"></div></div>
+        <span class="ride-bar-val">96%</span>
+      </div>
+      <div class="ride-bar">
+        <div class="ride-bar-label">Handling Precision</div>
+        <div class="ride-bar-track"><div class="ride-bar-fill" data-width="88"></div></div>
+        <span class="ride-bar-val">88%</span>
+      </div>
+      <div class="ride-bar">
+        <div class="ride-bar-label">Urban Agility</div>
+        <div class="ride-bar-track"><div class="ride-bar-fill" data-width="95"></div></div>
+        <span class="ride-bar-val">95%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SMART FEATURES ============ -->
+  <section class="product-smart-section">
+    <div class="smart-header reveal">
+      <div class="label">Smart Systems</div>
+      <h2 class="section-title reveal delay-1">Intelligent by nature.</h2>
+    </div>
+
+    <div class="smart-grid">
+      <div class="smart-item reveal delay-1">
+        <div class="smart-icon"><i class="fas fa-mobile-screen"></i></div>
+        <h3>STAPEX App</h3>
+        <p>Ride stats. Battery management. OTA updates. Your ride, in your pocket.</p>
+      </div>
+      <div class="smart-item reveal delay-2">
+        <div class="smart-icon"><i class="fas fa-location-dot"></i></div>
+        <h3>GPS Tracking</h3>
+        <p>Always know where your STAPEX is. Anti-theft alert system built in.</p>
+      </div>
+      <div class="smart-item reveal delay-3">
+        <div class="smart-icon"><i class="fas fa-battery-full"></i></div>
+        <h3>Smart Battery</h3>
+        <p>Adaptive power management. Battery health monitor. Thermal protection.</p>
+      </div>
+      <div class="smart-item reveal delay-4">
+        <div class="smart-icon"><i class="fas fa-gauge-high"></i></div>
+        <h3>Ride Modes</h3>
+        <p>ECO / Standard / Sport. Switch on the fly. Own every condition.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODEL COMPARISON ============ -->
+  <section class="product-compare-section">
+    <div class="compare-header">
+      <div class="label reveal">Compare</div>
+      <h2 class="section-title reveal delay-1">Which STAPEX<br/>are you?</h2>
+    </div>
+
+    <div class="compare-table-wrap reveal delay-2">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="compare-th-label"></th>
+            <th class="compare-th">
+              <div class="compare-model-name">Lite</div>
+            </th>
+            <th class="compare-th featured-col">
+              <div class="compare-badge">Recommended</div>
+              <div class="compare-model-name">Core</div>
+            </th>
+            <th class="compare-th">
+              <div class="compare-model-name">Pro</div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="compare-label">Top Speed</td>
+            <td>25 km/h</td>
+            <td class="featured-col">35 km/h</td>
+            <td>45 km/h</td>
+          </tr>
+          <tr>
+            <td class="compare-label">Range</td>
+            <td>60 km</td>
+            <td class="featured-col">80 km</td>
+            <td>120 km</td>
+          </tr>
+          <tr>
+            <td class="compare-label">Weight</td>
+            <td>17 kg</td>
+            <td class="featured-col">21 kg</td>
+            <td>24 kg</td>
+          </tr>
+          <tr>
+            <td class="compare-label">Motor</td>
+            <td>350W</td>
+            <td class="featured-col">500W</td>
+            <td>800W</td>
+          </tr>
+          <tr>
+            <td class="compare-label">App Connect</td>
+            <td><i class="fas fa-check" style="color:var(--grey-3)"></i></td>
+            <td class="featured-col"><i class="fas fa-check" style="color:var(--blue)"></i></td>
+            <td><i class="fas fa-check" style="color:var(--blue)"></i></td>
+          </tr>
+          <tr>
+            <td class="compare-label">Ride Modes</td>
+            <td>2</td>
+            <td class="featured-col">3</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td class="compare-label">GPS</td>
+            <td>—</td>
+            <td class="featured-col"><i class="fas fa-check" style="color:var(--blue)"></i></td>
+            <td><i class="fas fa-check" style="color:var(--blue)"></i></td>
+          </tr>
+          <tr>
+            <td class="compare-label">License</td>
+            <td>Not Required</td>
+            <td class="featured-col">Not Required</td>
+            <td>Required</td>
+          </tr>
+          <tr class="compare-price-row">
+            <td class="compare-label">Starting Price</td>
+            <td>¥4,999</td>
+            <td class="featured-col">¥7,999</td>
+            <td>¥12,999</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td><a href="buy.html" class="compare-cta">Order</a></td>
+            <td class="featured-col"><a href="buy.html" class="compare-cta compare-cta-featured">Order Core</a></td>
+            <td><a href="buy.html" class="compare-cta">Order</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ SPECS ============ -->
+  <section class="product-specs-section">
+    <div class="specs-header">
+      <div class="label reveal">Technical Specs</div>
+      <h2 class="section-title reveal delay-1">By the numbers.</h2>
+    </div>
+
+    <div class="specs-grid reveal delay-2">
+      <div class="spec-item">
+        <span class="spec-name">Motor Power</span>
+        <span class="spec-value">500W BLDC</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Battery</span>
+        <span class="spec-value">48V 20Ah Li-Ion</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Max Speed</span>
+        <span class="spec-value">35 km/h</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Range</span>
+        <span class="spec-value">80 km</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Charge Time</span>
+        <span class="spec-value">3.5h (Standard)</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Frame Material</span>
+        <span class="spec-value">6061 Aluminum Alloy</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Net Weight</span>
+        <span class="spec-value">21 kg</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Payload</span>
+        <span class="spec-value">100 kg</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Suspension</span>
+        <span class="spec-value">Front fork + Rear spring</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Brakes</span>
+        <span class="spec-value">Hydraulic disc (F+R)</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Tire</span>
+        <span class="spec-value">90/90-14 tubeless</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-name">Ingress Protection</span>
+        <span class="spec-value">IP65</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT CTA ============ -->
+  <section class="product-cta-section">
+    <div class="product-cta-bg">
+      <div class="product-cta-glow"></div>
+    </div>
+    <div class="product-cta-content reveal">
+      <h2 class="product-cta-title">
+        Ready to ride<br/>
+        <span class="product-cta-accent">your identity?</span>
+      </h2>
+      <div class="product-cta-actions reveal delay-1">
+        <a href="buy.html" class="btn btn-primary">Buy STAPEX Core</a>
+        <a href="buy.html" class="btn btn-outline">Book Test Ride</a>
+      </div>
+      <p class="product-cta-note reveal delay-2">Free delivery · 30-day returns · 2-year warranty</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">STA<span>P</span>EX</a>
+        <p class="footer-tagline">Legal Motorcycle Aesthetics.<br/>Built for those who refuse to compromise.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="product.html">STAPEX Lite</a></li>
+          <li><a href="product.html">STAPEX Core</a></li>
+          <li><a href="product.html">STAPEX Pro</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="design.html">Design</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="buy.html">Book a Ride</a></li>
+          <li><a href="#">Dealers</a></li>
+          <li><a href="#">Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 STAPEX. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
